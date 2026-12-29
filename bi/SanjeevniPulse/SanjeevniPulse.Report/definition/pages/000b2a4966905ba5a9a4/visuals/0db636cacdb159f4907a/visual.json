@@ -1,0 +1,59 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "name": "0db636cacdb159f4907a",
+  "position": {
+    "x": 335,
+    "y": 20,
+    "width": 299,
+    "height": 120,
+    "z": 535,
+    "tabOrder": 535
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactForecast"
+                    }
+                  },
+                  "Property": "Last Week MAE"
+                }
+              },
+              "queryRef": "FactForecast.Last Week MAE",
+              "nativeQueryRef": "Last Week MAE"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Last Week MAE'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

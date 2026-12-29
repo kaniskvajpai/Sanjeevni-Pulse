@@ -1,0 +1,59 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "name": "cf0d829f71315b2782e3",
+  "position": {
+    "x": 335,
+    "y": 20,
+    "width": 299,
+    "height": 120,
+    "z": 535,
+    "tabOrder": 535
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactOptimization"
+                    }
+                  },
+                  "Property": "Backlog Snapshot Reduction"
+                }
+              },
+              "queryRef": "FactOptimization.Backlog Snapshot Reduction",
+              "nativeQueryRef": "Backlog Snapshot Reduction"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Backlog Snapshot Reduction'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

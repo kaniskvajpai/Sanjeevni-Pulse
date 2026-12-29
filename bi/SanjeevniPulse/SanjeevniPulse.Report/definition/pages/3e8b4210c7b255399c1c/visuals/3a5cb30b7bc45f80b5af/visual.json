@@ -1,0 +1,59 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "name": "3a5cb30b7bc45f80b5af",
+  "position": {
+    "x": 335,
+    "y": 20,
+    "width": 299,
+    "height": 120,
+    "z": 535,
+    "tabOrder": 535
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactArrivals"
+                    }
+                  },
+                  "Property": "Observed Days"
+                }
+              },
+              "queryRef": "FactArrivals.Observed Days",
+              "nativeQueryRef": "Observed Days"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Observed Days'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "scope": "Independent daily historical simulations, zero starting backlog each day. Uniform baseline four stations/shift (96 station-hours), optimized uses no more than 96; 16 minutes/task, 80% productive. Decisions from forecasts only; applied to observed visit counts after decision. Not clinical staffing, actual waiting time or measured savings.",
+  "periods": {
+    "2022 stress test": {
+      "days": 337,
+      "baseline_backlog_snapshots": 99904,
+      "optimized_backlog_snapshots": 48516,
+      "reduction_pct": 51.43737988468931,
+      "baseline_closing_backlog": 25581,
+      "optimized_closing_backlog": 27273,
+      "baseline_station_hours": 32352,
+      "optimized_station_hours": 32138,
+      "days_better": 336,
+      "days_worse": 1
+    },
+    "pre-pandemic holdout": {
+      "days": 365,
+      "baseline_backlog_snapshots": 96482,
+      "optimized_backlog_snapshots": 42612,
+      "reduction_pct": 55.83424887543791,
+      "baseline_closing_backlog": 22508,
+      "optimized_closing_backlog": 24921,
+      "baseline_station_hours": 35040,
+      "optimized_station_hours": 34813,
+      "days_better": 364,
+      "days_worse": 1
+    }
+  }
+}

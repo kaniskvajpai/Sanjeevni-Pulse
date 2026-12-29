@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "Sanjeevni Pulse 2.0"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "72bbb198-e4a3-5521-bf50-ffe38a120709"
+  }
+}

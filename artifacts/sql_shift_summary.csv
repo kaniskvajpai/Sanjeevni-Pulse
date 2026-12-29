@@ -1,0 +1,13 @@
+source_split,shift,observed_shifts,visits,avg_visits,avg_visits_per_hour
+post,afternoon,365,42869,117.45,19.57
+post,morning,365,62059,170.02,24.29
+post,night,365,26519,72.65,6.6
+test,afternoon,365,40705,111.52,18.59
+test,morning,365,60430,165.56,23.65
+test,night,365,26215,71.82,6.53
+train,afternoon,410,42755,104.28,17.38
+train,morning,410,63540,154.98,22.14
+train,night,410,26868,65.53,5.96
+validation,afternoon,365,39222,107.46,17.91
+validation,morning,365,57929,158.71,22.67
+validation,night,365,24937,68.32,6.21

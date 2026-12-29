@@ -1,0 +1,8 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json",
+  "name": "4483afb126575bd799f3",
+  "displayName": "Historical model monitoring",
+  "displayOption": "FitToPage",
+  "height": 720,
+  "width": 1280
+}

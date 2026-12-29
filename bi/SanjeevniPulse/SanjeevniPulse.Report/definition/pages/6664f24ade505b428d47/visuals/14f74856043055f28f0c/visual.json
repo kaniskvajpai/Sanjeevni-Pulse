@@ -1,0 +1,91 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "name": "14f74856043055f28f0c",
+  "position": {
+    "x": 648,
+    "y": 260,
+    "width": 608,
+    "height": 428,
+    "z": 3248,
+    "tabOrder": 3248
+  },
+  "visual": {
+    "visualType": "clusteredBarChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactOptimization"
+                    }
+                  },
+                  "Property": "period"
+                }
+              },
+              "queryRef": "FactOptimization.period",
+              "nativeQueryRef": "period"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactOptimization"
+                    }
+                  },
+                  "Property": "Baseline Closing Backlog"
+                }
+              },
+              "queryRef": "FactOptimization.Baseline Closing Backlog",
+              "nativeQueryRef": "Baseline Closing Backlog"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactOptimization"
+                    }
+                  },
+                  "Property": "Optimized Closing Backlog"
+                }
+              },
+              "queryRef": "FactOptimization.Optimized Closing Backlog",
+              "nativeQueryRef": "Optimized Closing Backlog"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Closing backlog trade-off (simulated)'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

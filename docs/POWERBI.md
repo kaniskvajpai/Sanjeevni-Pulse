@@ -1,0 +1,8 @@
+# Native Power BI Project
+Open bi/SanjeevniPulse/SanjeevniPulse.pbip in Power BI Desktop (Windows). If required enable the Power BI Project and enhanced report format options, then reopen. The four pages use a portable import model with embedded gzipped warehouse CSV data and 1-to-many single-direction relationships. No Power BI Service publication, workspace, account or absolute path needed.
+
+Pages: Historical demand, Forecast reliability, Historical model monitoring, Hypothetical check-in scenarios. All visit counts are historical; simulated workload outcomes are not hospital data or outcomes. Use the slicers for the relevant fact table and shared shift/date dimensions. Optimization is daily grain and not filterable by shift. No direct fact-to-fact joins. Date dimension contains observed dates only; no time-intelligence marked calendar.
+
+The artifact has passed local structural checks: exact gzip-decoded CSV bytes equal each warehouse CSV; measure/column references resolve; relationship references valid. Power BI Desktop rendered all 4 pages on Windows. Original screenshots in docs/screenshots verify demand, prediction metrics, monitoring and scenario views. The displayed totals and percentages reconcile with the exported tables; card display units round some counts to K. The source file is PBIP not a claimed PBIX export. Save As PBIX only after opening.
+
+If Power BI Desktop version cannot open the project, import the CSVs from warehouse/, define relationships via schema.sql, and create the DAX measures listed in model.bim or src/build_powerbi.py. Refresh snapshot by running python -m src.pipeline, close the PBIP before regeneration, then reopen and refresh data.

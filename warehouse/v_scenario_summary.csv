@@ -1,0 +1,3 @@
+period,replay_days,baseline_hours,optimized_hours,baseline_backlog,optimized_backlog,baseline_closing,optimized_closing
+2022 stress test,337,32352,32138,99904,48516,25581,27273
+pre-pandemic holdout,365,35040,34813,96482,42612,22508,24921

@@ -1,0 +1,59 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "name": "9b38a82816bf507ea643",
+  "position": {
+    "x": 957,
+    "y": 20,
+    "width": 299,
+    "height": 120,
+    "z": 1157,
+    "tabOrder": 1157
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactForecast"
+                    }
+                  },
+                  "Property": "90% Interval Coverage"
+                }
+              },
+              "queryRef": "FactForecast.90% Interval Coverage",
+              "nativeQueryRef": "90% Interval Coverage"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'90% Interval Coverage'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

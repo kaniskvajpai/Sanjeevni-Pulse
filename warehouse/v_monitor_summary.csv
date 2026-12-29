@@ -1,0 +1,7 @@
+period,shift_key,windows,flagged_windows,flagged_pct
+2022 stress test,1,310,198,63.87096774193548
+2022 stress test,2,310,300,96.7741935483871
+2022 stress test,3,310,275,88.70967741935483
+pre-pandemic holdout,1,338,88,26.035502958579883
+pre-pandemic holdout,2,338,304,89.94082840236686
+pre-pandemic holdout,3,338,283,83.72781065088756

@@ -1,0 +1,59 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "name": "5019575080315a4ea7d8",
+  "position": {
+    "x": 24,
+    "y": 20,
+    "width": 299,
+    "height": 120,
+    "z": 224,
+    "tabOrder": 224
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactMonitor"
+                    }
+                  },
+                  "Property": "Mean Rolling MAE"
+                }
+              },
+              "queryRef": "FactMonitor.Mean Rolling MAE",
+              "nativeQueryRef": "Mean Rolling MAE"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Mean Rolling MAE'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

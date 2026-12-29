@@ -1,0 +1,77 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "name": "b6b47adb8708530a88be",
+  "position": {
+    "x": 24,
+    "y": 260,
+    "width": 608,
+    "height": 428,
+    "z": 2624,
+    "tabOrder": 2624
+  },
+  "visual": {
+    "visualType": "lineChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "DimDate"
+                    }
+                  },
+                  "Property": "month_label"
+                }
+              },
+              "queryRef": "DimDate.month_label",
+              "nativeQueryRef": "month_label"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactMonitor"
+                    }
+                  },
+                  "Property": "Mean Rolling MAE"
+                }
+              },
+              "queryRef": "FactMonitor.Mean Rolling MAE",
+              "nativeQueryRef": "Mean Rolling MAE"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Mean 28-day MAE by month'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

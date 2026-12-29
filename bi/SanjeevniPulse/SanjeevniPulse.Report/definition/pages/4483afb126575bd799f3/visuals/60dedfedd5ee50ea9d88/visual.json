@@ -1,0 +1,59 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "name": "60dedfedd5ee50ea9d88",
+  "position": {
+    "x": 335,
+    "y": 20,
+    "width": 299,
+    "height": 120,
+    "z": 535,
+    "tabOrder": 535
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactMonitor"
+                    }
+                  },
+                  "Property": "Mean Rolling Coverage"
+                }
+              },
+              "queryRef": "FactMonitor.Mean Rolling Coverage",
+              "nativeQueryRef": "Mean Rolling Coverage"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Mean Rolling Coverage'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

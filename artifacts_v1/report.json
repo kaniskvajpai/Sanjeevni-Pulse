@@ -1,0 +1,181 @@
+{
+  "data_audit": {
+    "source_days": 1867,
+    "inconsistent_days": 256,
+    "discarded_early_days": 362,
+    "last_inconsistent_day_index": 386,
+    "accepted_days": 1505,
+    "accepted_arrivals": 514048,
+    "source_sha256": {
+      "Y_train.csv": "39f4cedf74df2b379f0ae8ed43837b66313f8580aa452a37395e3a50912c022a",
+      "Y_validation.csv": "e7232b420062823c0d70407a921de154867577010efd839ee49ed06ff4cfb318",
+      "Y_test.csv": "6b4a4ce0a8b3623a62d9d89ef29a072fb77831ce12fa39624a2e3603da9ef30f",
+      "Y_post-covid.csv": "eee9d957d32f8b313457368ee490cf4971a89aee7cf047fc53f58ce15a863755"
+    },
+    "pre_days": 1140,
+    "post_days": 365
+  },
+  "selected": "hist_gradient_boost",
+  "selection_metrics": {
+    "last_week": {
+      "mae": 12.843537414965986,
+      "rmse": 16.150904020526905,
+      "wape_pct": 11.294027565084226,
+      "bias": 0.0,
+      "n": 735
+    },
+    "weekday_mean4": {
+      "mae": 10.7921768707483,
+      "rmse": 13.532032417953491,
+      "wape_pct": 9.490153617917304,
+      "bias": -0.35272108843537414,
+      "n": 735
+    },
+    "ridge": {
+      "mae": 10.32662956434951,
+      "rmse": 13.00730554090622,
+      "wape_pct": 9.080772312639846,
+      "bias": -0.40390800185914055,
+      "n": 735
+    },
+    "hist_gradient_boost": {
+      "mae": 9.923715356813918,
+      "rmse": 12.589518067940547,
+      "wape_pct": 8.726467729778701,
+      "bias": -1.177834995623571,
+      "n": 735
+    },
+    "random_forest": {
+      "mae": 9.965343427542129,
+      "rmse": 12.750091389685055,
+      "wape_pct": 8.763073577770225,
+      "bias": -1.325517917846024,
+      "n": 735
+    }
+  },
+  "calibration_padding": {
+    "afternoon": 14.45199812187333,
+    "morning": 26.229471881210998,
+    "night": 12.527529995502732
+  },
+  "splits": {
+    "train": {
+      "days": 382,
+      "first_index": 415,
+      "last_index": 796,
+      "rows": 1146
+    },
+    "selection": {
+      "days": 245,
+      "first_index": 797,
+      "last_index": 1041,
+      "rows": 735
+    },
+    "calibration": {
+      "days": 120,
+      "first_index": 1042,
+      "last_index": 1161,
+      "rows": 360
+    },
+    "test": {
+      "days": 365,
+      "first_index": 1162,
+      "last_index": 1526,
+      "rows": 1095
+    },
+    "post": {
+      "days": 337,
+      "first_index": 2226,
+      "last_index": 2562,
+      "rows": 1011
+    }
+  },
+  "periods": {
+    "pre-pandemic holdout": {
+      "model": {
+        "mae": 10.469767276855977,
+        "rmse": 14.038469715691544,
+        "wape_pct": 9.002273394705375,
+        "bias": -1.9047768003812822,
+        "n": 1095,
+        "upper_coverage_pct": 88.67579908675799
+      },
+      "baseline": {
+        "mae": 13.636529680365296,
+        "rmse": 18.041504660392352,
+        "wape_pct": 11.72516686297605,
+        "bias": -0.06757990867579909,
+        "n": 1095
+      },
+      "by_shift": {
+        "afternoon": {
+          "mae": 10.215654864139607,
+          "rmse": 13.485212310576621,
+          "wape_pct": 9.160334173715652,
+          "bias": -0.9041439117595579,
+          "n": 365,
+          "upper_coverage_pct": 86.3013698630137
+        },
+        "morning": {
+          "mae": 13.485263254599255,
+          "rmse": 17.46085632134709,
+          "wape_pct": 8.145161489208553,
+          "bias": -3.6135283761906405,
+          "n": 365,
+          "upper_coverage_pct": 92.05479452054794
+        },
+        "night": {
+          "mae": 7.708383711829069,
+          "rmse": 10.22269247014269,
+          "wape_pct": 10.73263419728251,
+          "bias": -1.1966581131936487,
+          "n": 365,
+          "upper_coverage_pct": 87.67123287671232
+        }
+      }
+    },
+    "2022 stress test": {
+      "model": {
+        "mae": 11.41628756559216,
+        "rmse": 15.77174730369809,
+        "wape_pct": 9.435334049027741,
+        "bias": -2.5678843642143248,
+        "n": 1011,
+        "upper_coverage_pct": 85.65776458951532
+      },
+      "baseline": {
+        "mae": 14.329376854599406,
+        "rmse": 19.60058639789749,
+        "wape_pct": 11.842944263688832,
+        "bias": -0.16122650840751732,
+        "n": 1011
+      },
+      "by_shift": {
+        "afternoon": {
+          "mae": 12.10780095567644,
+          "rmse": 17.010406117840965,
+          "wape_pct": 10.209244932226488,
+          "bias": -1.0573046608910497,
+          "n": 337,
+          "upper_coverage_pct": 81.60237388724035
+        },
+        "morning": {
+          "mae": 13.618950811954944,
+          "rmse": 18.09676066207326,
+          "wape_pct": 7.970522773833518,
+          "bias": -5.573348303505107,
+          "n": 337,
+          "upper_coverage_pct": 89.02077151335311
+        },
+        "night": {
+          "mae": 8.522110929145102,
+          "rmse": 11.375296755728192,
+          "wape_pct": 11.591199027815712,
+          "bias": -1.073000128246817,
+          "n": 337,
+          "upper_coverage_pct": 86.35014836795251
+        }
+      }
+    }
+  }
+}

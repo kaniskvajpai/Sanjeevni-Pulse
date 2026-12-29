@@ -1,0 +1,59 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "name": "1dc6d6f0b97a5f5098c5",
+  "position": {
+    "x": 24,
+    "y": 152,
+    "width": 610,
+    "height": 96,
+    "z": 1544,
+    "tabOrder": 1544
+  },
+  "visual": {
+    "visualType": "slicer",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactOptimization"
+                    }
+                  },
+                  "Property": "period"
+                }
+              },
+              "queryRef": "FactOptimization.period",
+              "nativeQueryRef": "period"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Evaluation period'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "name": "befa82c39aea5416b0ce",
+  "position": {
+    "x": 24,
+    "y": 260,
+    "width": 608,
+    "height": 428,
+    "z": 2624,
+    "tabOrder": 2624
+  },
+  "visual": {
+    "visualType": "clusteredBarChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactOptimization"
+                    }
+                  },
+                  "Property": "period"
+                }
+              },
+              "queryRef": "FactOptimization.period",
+              "nativeQueryRef": "period"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactOptimization"
+                    }
+                  },
+                  "Property": "Baseline Backlog Snapshots"
+                }
+              },
+              "queryRef": "FactOptimization.Baseline Backlog Snapshots",
+              "nativeQueryRef": "Baseline Backlog Snapshots"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactOptimization"
+                    }
+                  },
+                  "Property": "Optimized Backlog Snapshots"
+                }
+              },
+              "queryRef": "FactOptimization.Optimized Backlog Snapshots",
+              "nativeQueryRef": "Optimized Backlog Snapshots"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Sum of backlog snapshots (simulated)'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

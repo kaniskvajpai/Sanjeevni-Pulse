@@ -1,0 +1,45 @@
+{
+  "window_days": 28,
+  "policy": "Illustrative thresholds, not clinical alerts; MAE > 125% calibration MAE, central interval coverage <80%, or lag-7 input PSI >0.25. Reference bins learned from calibration (five quantile bins with tail bins; 0.5 pseudocount). Adjacent rolling windows overlap and flags are not independent.",
+  "reference": {
+    "afternoon": {
+      "mae": 8.951134892325111,
+      "mae_limit": 11.18891861540639,
+      "coverage_floor_pct": 80.0,
+      "psi_limit": 0.25,
+      "n": 120
+    },
+    "morning": {
+      "mae": 14.62605243460812,
+      "mae_limit": 18.282565543260148,
+      "coverage_floor_pct": 80.0,
+      "psi_limit": 0.25,
+      "n": 120
+    },
+    "night": {
+      "mae": 7.451484603323342,
+      "mae_limit": 9.314355754154178,
+      "coverage_floor_pct": 80.0,
+      "psi_limit": 0.25,
+      "n": 120
+    }
+  },
+  "summary": [
+    {
+      "period": "2022 stress test",
+      "number_of_windows": 930,
+      "flagged_windows": 773,
+      "flag_pct": 83.11827956989248,
+      "mean_rolling_mae": 11.374638662792249,
+      "mean_rolling_coverage_pct": 89.05145929339476
+    },
+    {
+      "period": "pre-pandemic holdout",
+      "number_of_windows": 1014,
+      "flagged_windows": 675,
+      "flag_pct": 66.5680473372781,
+      "mean_rolling_mae": 10.449279998180561,
+      "mean_rolling_coverage_pct": 91.72302056917441
+    }
+  ]
+}

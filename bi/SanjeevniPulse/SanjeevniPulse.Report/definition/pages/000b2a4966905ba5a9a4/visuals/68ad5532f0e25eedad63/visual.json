@@ -1,0 +1,105 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "name": "68ad5532f0e25eedad63",
+  "position": {
+    "x": 648,
+    "y": 260,
+    "width": 608,
+    "height": 428,
+    "z": 3248,
+    "tabOrder": 3248
+  },
+  "visual": {
+    "visualType": "clusteredBarChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "DimShift"
+                    }
+                  },
+                  "Property": "shift"
+                }
+              },
+              "queryRef": "DimShift.shift",
+              "nativeQueryRef": "shift"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactForecast"
+                    }
+                  },
+                  "Property": "MAE"
+                }
+              },
+              "queryRef": "FactForecast.MAE",
+              "nativeQueryRef": "MAE"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactForecast"
+                    }
+                  },
+                  "Property": "Last Week MAE"
+                }
+              },
+              "queryRef": "FactForecast.Last Week MAE",
+              "nativeQueryRef": "Last Week MAE"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactForecast"
+                    }
+                  },
+                  "Property": "Four Week MAE"
+                }
+              },
+              "queryRef": "FactForecast.Four Week MAE",
+              "nativeQueryRef": "Four Week MAE"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Model and baseline MAE by shift'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

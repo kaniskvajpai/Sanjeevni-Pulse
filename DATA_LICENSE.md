@@ -1,0 +1,7 @@
+# Source and data rights
+
+Crisafulli P, del Río Mangada A, Sampedro JJS, Mirasso CR, Toral R, Galla T (2026). Forecasting emergency department visits in the reference hospital of the Balearic Islands: The role of tourist and weather data. PLOS One 21(3): e0343713. https://doi.org/10.1371/journal.pone.0343713
+
+Published repository: https://github.com/complexParide/son_espases ; archive DOI https://doi.org/10.5281/zenodo.18245781 ; source repository license MIT (copy in data/SOURCE_LICENSE.txt). Upstream commit adbc301830469ac6d1315f4910c69ae8f3497692. The four Y CSVs are unmodified published aggregate counts, not individual records. We do not use their code or X files. SHA-256 checksums are in artifacts/report.json. Our transformations include validation, exclusion of inconsistent early data, date-index reconstruction, reshaping, original forecasting and summaries. No association with the hospital or authors is implied.
+
+The article describes three shifts: morning 08:00–15:00, afternoon 15:00–21:00, night 21:00–08:00. Our date labels are reconstructed from the source day index plus its Dec 26, 2015 reference origin; pre-period X-file calendar checks match that mapping, but the article gives one-day-earlier starts for the validation and test periods. The 2022 X file day index is one less than the Y file. We rely only on Y rows ordered by day, avoid exogenous joins and mark dates as reconstructed, not raw clinical timestamps. The 2022 Y dates correspond to Jan 1–Dec 31 as reported by the paper. No individual data or clinical risk labels are displayed.
