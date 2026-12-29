@@ -23,4 +23,4 @@
 - Forecast-only integer optimization followed by retrospective replay
 - Automated checks for grain, leakage, conservation, source hashes, warehouse integrity, inference equality and BI bindings
 
-Native Power BI Desktop rendering was confirmed on Windows for all four pages; hosted GitHub Actions runs remain pending until executed on that platform. All local tests passed. No claim of patient diagnosis, actual staffing recommendation, clinical impact, real cost savings or production hospital deployment.
+Native Power BI Desktop rendering was confirmed on Windows for all four pages; the [hosted GitHub Actions reproducibility workflow](https://github.com/kaniskvajpai/Sanjeevni-Pulse/actions/runs/52482634076) succeeded. All local tests passed. The [public Streamlit dashboard](https://kanishk-sanjeevni-pulse.streamlit.app/) was verified on all four tabs. No claim of patient diagnosis, actual staffing recommendation, clinical impact, real cost savings or production hospital deployment.

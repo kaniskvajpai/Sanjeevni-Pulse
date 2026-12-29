@@ -1,4 +1,6 @@
 # Sanjeevni Pulse 2.0
+
+**[Live Streamlit dashboard](https://kanishk-sanjeevni-pulse.streamlit.app/)** · [Verified GitHub Actions run](https://github.com/kaniskvajpai/Sanjeevni-Pulse/actions/runs/52482634076) · [Executive case study](docs/CASE_STUDY.md)
 ### Hospital Operations Intelligence | Forecasting • SQL • Business Intelligence • Optimization • Model Monitoring
 
 An end-to-end portfolio case study for ED visit-volume analytics and hypothetical administrative check-in workload planning. This is a historical, educational system, not a clinical diagnosis, triage tool, staffing recommendation, or current hospital forecast.
